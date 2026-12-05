@@ -20,7 +20,7 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 <img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
 
@@ -28,29 +28,29 @@ I'm a **Full Stack Developer** who enjoys turning complex problems into simple, 
 
 With experience across web, mobile, and backend development, I focus on building products that are maintainable, performant, and ready to scale.
 
-- 🚀 Building production applications with **Next.js** and **React**
-- 📱 Developing mobile experiences with **React Native** and **Expo**
-- ⚙️ Creating backend services with **Node.js** and **NestJS**
-- 🏗️ Interested in software architecture and system design
-- 🤖 Exploring AI and its practical applications in software
+- Building production applications with **Next.js** and **React**
+- Developing mobile experiences with **React Native** and **Expo**
+- Creating backend services with **Node.js** and **NestJS**
+- Interested in software architecture and system design
+- Exploring AI and its practical applications in software
 
 <br clear="right"/>
 
 ---
 
-## 📍 Quick Facts
+## Quick Facts
 
 | Info | Details |
 |:--|:--|
-| 📍 **Based in** | Qazvin, Iran |
-| 💼 **Role** | Full Stack Developer |
-| 🎯 **Focus** | Architecture · Performance · Maintainability |
-| 🌱 **Learning** | AI applications, system design |
-| 📫 **Contact** | mohammadabbasi378@gmail.com |
+| **Based in** | Qazvin, Iran |
+| **Role** | Full Stack Developer |
+| **Focus** | Architecture, performance, maintainability |
+| **Learning** | AI applications, system design |
+| **Contact** | mohammadabbasi378@gmail.com |
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -80,19 +80,34 @@ With experience across web, mobile, and backend development, I focus on building
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Overview
 
-<p align="center">
-  <img
-    src="./github-metrics.svg"
-    alt="Mohammad's GitHub statistics"
-    width="100%"
-  />
-</p>
+<div align="center">
+
+| Metric | Value |
+|:--|--:|
+| Public repositories | 29 |
+| Total stars | 58 |
+| Commits | 75 |
+| Pull requests | 3 |
+| Followers | 18 |
+
+**Top languages** (by public repositories)
+
+| Language | Repositories |
+|:--|--:|
+| JavaScript | 12 |
+| TypeScript | 5 |
+| HTML | 2 |
+| Python | 2 |
+
+<sub>Snapshot of public GitHub data. Counts are updated manually.</sub>
+
+</div>
 
 ---
 
-## 🔭 Currently Interested In
+## Currently Interested In
 
 <table>
 <tr>
@@ -121,7 +136,7 @@ With experience across web, mobile, and backend development, I focus on building
 
 ---
 
-## 🧠 My Approach
+## My Approach
 
 ```typescript
 const mohammad = {
@@ -151,7 +166,7 @@ const mohammad = {
 
 <div align="center">
 
-### 🤝 Let's Build Something Great
+### Let's Build Something Great
 
 Open to interesting projects, collaboration, and challenging engineering problems.
 
