@@ -30,6 +30,16 @@ I build web and mobile products with **Next.js**, **React Native**, and **NestJS
 
 ---
 
+## GitHub Streak
+
+<div align="center">
+
+[![GitHub card](https://githubcard.com/Moabbasi378.svg)](https://github.com/Moabbasi378)
+
+</div>
+
+---
+
 <div align="center">
 
 **Simple solutions. Solid foundations.**
