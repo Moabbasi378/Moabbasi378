@@ -70,16 +70,24 @@ With experience across web, mobile, and backend development, I focus on building
 
 ## GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img
+    src="./github-metrics.svg"
+    alt="Mohammad's GitHub statistics"
+    width="100%"
+  />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Moabbasi378&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C8CFF&icon_color=7C8CFF&text_color=C9D1D9" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=Moabbasi378&hide_border=true&background=0D1117&ring=7C8CFF&fire=7C8CFF&currStreakLabel=7C8CFF" alt="GitHub contribution streak"/>
+---
 
-<br/><br/>
+### GitHub Metrics
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378&layout=compact&hide_border=true&bg_color=0D1117&title_color=7C8CFF&text_color=C9D1D9" alt="Most used languages"/>
+The statistics above are rendered from [`github-metrics.svg`](./github-metrics.svg), which is generated
+automatically with [lowlighter/metrics](https://github.com/lowlighter/metrics) through GitHub Actions
+(`.github/workflows/metrics.yml`). The workflow runs once every day and can also be triggered manually;
+the generated SVG is committed directly to this repository, so no third-party statistics endpoints are used.
 
-</div>
+See the workflow file for setup instructions and the required repository secret (`METRICS_TOKEN`).
 
 ---
 

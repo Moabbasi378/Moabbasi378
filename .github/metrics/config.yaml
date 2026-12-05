@@ -1,0 +1,21 @@
+# lowlighter/metrics configuration
+# Generates github-metrics.svg (see .github/workflows/metrics.yml)
+# Reference: https://github.com/lowlighter/metrics
+
+user: Moabbasi378
+
+# Sections included in the generated SVG
+base:
+  - header           # Profile overview
+  - activity         # Contribution activity
+  - community        # Community statistics
+  - repositories     # Repository statistics
+
+# Most-used programming languages (maximum 8 displayed)
+languages:
+  limit: 8
+  threshold: 0%
+
+# Plugins
+plugins:
+  isocalendar: yes   # Contribution calendar
