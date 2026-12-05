@@ -1,133 +1,162 @@
-&#x20;\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mohammad%20Abbasi&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native&descSize=16&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=200\&section=header\&text=Mohammad%20Abbasi\&fontSize=44\&fontColor=fff\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native\&descSize=16\&descAlignY=58)"/>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mohammad%20Abbasi&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native&descSize=16&descAlignY=58"/>
 
-\<div align="center">
+<div align="center">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=7C8CFF&center=true&vCenter=true&width=600&lines=Building+products+from+idea+to+production;Web+%26+Mobile+Development;Clean+Code+%7C+Scalable+Architecture+%7C+Performance)](https://git.io/typing-svg)
 
+<br/>
 
-\<br/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378" alt="Profile views"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/Moabbasi378?style=flat-square&logo=github&label=Followers&color=7C8CFF" alt="Followers"/>
 
-\<img src="[https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378](https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378)" alt="Profile Views"/>
-\&nbsp;
-\<img src="[https://img.shields.io/github/followers/Moabbasi378?style=flat-square&logo=github&logoColor=white&label=Followers&color=7C8CFF](https://img.shields.io/github/followers/Moabbasi378?style=flat-square\&logo=github\&logoColor=white\&label=Followers\&color=7C8CFF)" alt="Followers"/>
+<br/><br/>
 
-\<br/>\<br/>
+<a href="https://github.com/Moabbasi378"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/mohammad-abbasi378"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mohammadabbasi378@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-\<a href="[https://github.com/Moabbasi378](https://github.com/Moabbasi378)">\<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
-\<a href="[https://www.linkedin.com/in/mohammad-abbasi378](https://www.linkedin.com/in/mohammad-abbasi378)">\<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />\</a>
-\<a href="mailto\:mohammadabbasi378\@gmail.com">\<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" />\</a>
-
-\</div>
-
----
-
-## 👨‍💻 About Me
-
-\<img align="right" width="270" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
-
-I'm a **Full Stack Developer** passionate about building reliable, scalable, and high-performance digital products.
-
-I work across the entire development lifecycle, from designing intuitive interfaces to architecting backend services and shipping production-ready applications.
-
-- Building modern web applications with **Next.js and React**
-- Developing cross-platform mobile applications with **React Native and Expo**
-- Designing scalable backend services with **Node.js and NestJS**
-- Focused on clean architecture, performance, and maintainability
-- Exploring AI-powered applications and intelligent systems
-
-\<br clear="both"/>
+</div>
 
 ---
 
-## 🧰 Technology Stack
+## About Me
 
-### Frontend & UI
+<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,redux,html,css](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,redux,html,css)" />
-\</p>
+I'm a Full Stack Developer who enjoys turning complex problems into simple, reliable software.
 
-### Backend & Database
+With experience across web, mobile, and backend development, I focus on building products that are maintainable, performant, and ready to scale.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,firebase](https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,firebase)" /> \</p>
+- Building production applications with Next.js and React
+- Developing mobile experiences with React Native and Expo
+- Creating backend services with Node.js and NestJS
+- Interested in software architecture and system design
+- Exploring AI and its practical applications in software
 
-### Mobile Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,expo](https://skillicons.dev/icons?i=react,expo)" />
-\</p>
-
-### DevOps & Tools
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,figma,postman,linux](https://skillicons.dev/icons?i=docker,aws,git,github,figma,postman,linux)" />
-\</p>
+<br clear="right"/>
 
 ---
 
-## 📊 GitHub Analytics
+## Tech Stack
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Moabbasi378&show_icons=true&hide_border=true&theme=tokyonight&title_color=7C8CFF&icon_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Moabbasi378\&show_icons=true\&hide_border=true\&theme=tokyonight\&title_color=7C8CFF\&icon_color=7C8CFF\&text_color=C9D1D9\&bg_color=0D1117)" alt="GitHub Statistics"/>
+**Frontend**
 
-\<img width="49%" src="[https://streak-stats.demolab.com/?user=Moabbasi378&hide_border=true&theme=tokyonight&background=0D1117](https://streak-stats.demolab.com/?user=Moabbasi378\&hide_border=true\&theme=tokyonight\&background=0D1117)" alt="GitHub Streak"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,redux,vite,html,css" alt="Frontend technologies"/>
 
-\<br/>\<br/>
+<br/>
 
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378&layout=compact&hide_border=true&theme=tokyonight&title_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378\&layout=compact\&hide_border=true\&theme=tokyonight\&title_color=7C8CFF\&text_color=C9D1D9\&bg_color=0D1117)" alt="Most Used Languages"/>
+**Backend & Databases**
 
-\</div>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,firebase" alt="Backend technologies"/>
+
+<br/>
+
+**Mobile Development**
+
+<img src="https://skillicons.dev/icons?i=react,expo" alt="Mobile technologies"/>
+
+<br/>
+
+**Tools & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,figma,postman" alt="Development tools"/>
+
+</div>
 
 ---
 
-## 💡 Engineering Philosophy
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Moabbasi378&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C8CFF&icon_color=7C8CFF&text_color=C9D1D9" alt="GitHub statistics"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=Moabbasi378&hide_border=true&background=0D1117&ring=7C8CFF&fire=7C8CFF&currStreakLabel=7C8CFF" alt="GitHub contribution streak"/>
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378&layout=compact&hide_border=true&bg_color=0D1117&title_color=7C8CFF&text_color=C9D1D9" alt="Most used languages"/>
+
+</div>
+
+---
+
+## Currently Interested In
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Software Engineering**
+
+- Clean architecture
+- Scalable backend systems
+- Performance optimization
+- Developer experience
+
+</td>
+<td width="50%" valign="top">
+
+**Exploration**
+
+- Artificial Intelligence
+- System design
+- Open-source development
+- Linux and infrastructure
+
+</td>
+</tr>
+</table>
+
+---
+
+## A Little About My Approach
 
 ```typescript
 const mohammad = {
   role: "Full Stack Developer",
 
-  technologies: {
-    frontend: ["Next.js", "React", "TypeScript"],
-    mobile: ["React Native", "Expo"],
-    backend: ["Node.js", "NestJS"],
-    database: ["PostgreSQL", "MongoDB", "Redis"],
-  },
-
-  interests: [
-    "Software Architecture",
-    "Performance Engineering",
-    "Scalable Systems",
-    "AI-Powered Applications",
+  primaryStack: [
+    "Next.js",
+    "React",
+    "React Native",
+    "TypeScript",
+    "Node.js",
+    "NestJS",
   ],
 
-  philosophy: "Simple solutions. Solid foundations.",
+  focus: [
+    "Architecture",
+    "Performance",
+    "Maintainability",
+    "User Experience",
+  ],
+
+  mindset: "Build things that last.",
 } as const;
 ```
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-I'm always interested in meaningful projects, engineering challenges, and opportunities to build something valuable.
+### Let's Build Something Great
 
-\<div align="center">
+Open to interesting projects, collaboration, and challenging engineering problems.
 
-\<a href="[https://github.com/Moabbasi378](https://github.com/Moabbasi378)">
-\<img src="[https://img.shields.io/badge/Explore_My_Projects-7C8CFF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Projects-7C8CFF?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Moabbasi378">
+  <img src="https://img.shields.io/badge/Explore_My_GitHub-7C8CFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/mohammad-abbasi378">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/mohammad-abbasi378](https://www.linkedin.com/in/mohammad-abbasi378)">
-\<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<br/><br/>
 
-\<a href="mailto\:mohammadabbasi378\@gmail.com">
-\<img src="[https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+*Simple solutions. Solid foundations.*
 
-\<br/>\<br/>
+</div>
 
-*"Build with purpose. Keep it simple. Make it scale."*
-
-\</div>
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=140\&section=footer)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer"/>
