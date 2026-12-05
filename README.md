@@ -1,90 +1,133 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mohammad%20Abbasi&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native&descSize=16&descAlignY=58"/>
+&#x20;\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mohammad%20Abbasi&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native&descSize=16&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=200\&section=header\&text=Mohammad%20Abbasi\&fontSize=44\&fontColor=fff\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Developer%20—%20Next.js%20•%20React%20•%20React%20Native\&descSize=16\&descAlignY=58)"/>
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=7C8CFF&center=true&vCenter=true&width=600&lines=Ship+fast.+Build+clean.+Scale+smart.;Next.js+%2B+TypeScript+%2B+Node.js+%2B+Expo;Mobile+%26+Web+%—%+end+to+end" />
 
-<br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378" alt="views" />
-<img src="https://img.shields.io/github/followers/Moabbasi378?style=flat-square&logo=github&logoColor=white&label=Followers&color=7C8CFF" alt="followers" />
-<img src="https://img.shields.io/badge/Focus-Full_Stack-7C8CFF?style=flat-square" alt="focus" />
+\<br/>
 
-<br/><br/>
+\<img src="[https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378](https://visitor-badge.laobi.icu/badge?page_id=Moabbasi378.Moabbasi378)" alt="Profile Views"/>
+\&nbsp;
+\<img src="[https://img.shields.io/github/followers/Moabbasi378?style=flat-square&logo=github&logoColor=white&label=Followers&color=7C8CFF](https://img.shields.io/github/followers/Moabbasi378?style=flat-square\&logo=github\&logoColor=white\&label=Followers\&color=7C8CFF)" alt="Followers"/>
 
-<a href="https://github.com/Moabbasi378"><img src="https://img.shields.io/badge/GitHub-Follow-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/mohammad-abbasi378"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:mohammadabbasi378@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+\<br/>\<br/>
 
-</div>
+\<a href="[https://github.com/Moabbasi378](https://github.com/Moabbasi378)">\<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://www.linkedin.com/in/mohammad-abbasi378](https://www.linkedin.com/in/mohammad-abbasi378)">\<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />\</a>
+\<a href="mailto\:mohammadabbasi378\@gmail.com">\<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" />\</a>
 
-<br/>
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" />
-
-### ⚡ About Me
-
-Full Stack Developer building **fast, scalable** web & mobile apps.
-
-- 🔭 Currently building with **Next.js + TypeScript + React Native**
-- 🌱 Into **clean architecture, performance & great DX**
-- 💬 Ask me about **React, Node.js, Expo, Tailwind**
-- 📫 Reach me: **mohammadabbasi378@gmail.com**
-- ⚡ Motto: *“Simple solutions. Solid foundations.”*
-
-<br clear="both"/>
+\</div>
 
 ---
 
-<h2 align="center">🛠️ Tech Stack</h2>
+## 👨‍💻 About Me
 
-<div align="center">
+\<img align="right" width="270" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
 
-[![Skills](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,redux,nodejs,express,expo,postgres,mongodb,redis,docker,aws,firebase,git,figma,postman&perline=10)](https://skillicons.dev)
+I'm a **Full Stack Developer** passionate about building reliable, scalable, and high-performance digital products.
 
-<br/>
+I work across the entire development lifecycle, from designing intuitive interfaces to architecting backend services and shipping production-ready applications.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Postgres-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+- Building modern web applications with **Next.js and React**
+- Developing cross-platform mobile applications with **React Native and Expo**
+- Designing scalable backend services with **Node.js and NestJS**
+- Focused on clean architecture, performance, and maintainability
+- Exploring AI-powered applications and intelligent systems
 
-</div>
+\<br clear="both"/>
 
 ---
 
-<h2 align="center">📊 Stats</h2>
+## 🧰 Technology Stack
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Moabbasi378&show_icons=true&hide_border=true&theme=tokyonight&title_color=7C8CFF&icon_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=Moabbasi378&hide_border=true&theme=tokyonight&background=0D1117" alt="Streak" />
-  <br/><br/>
-  <img width="58%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378&layout=compact&hide_border=true&theme=tokyonight&title_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages" />
-</div>
+### Frontend & UI
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,redux,html,css](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,redux,html,css)" />
+\</p>
+
+### Backend & Database
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,firebase](https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis,firebase)" /> \</p>
+
+### Mobile Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,expo](https://skillicons.dev/icons?i=react,expo)" />
+\</p>
+
+### DevOps & Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,figma,postman,linux](https://skillicons.dev/icons?i=docker,aws,git,github,figma,postman,linux)" />
+\</p>
 
 ---
 
-<h2 align="center">💻 Code</h2>
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Moabbasi378&show_icons=true&hide_border=true&theme=tokyonight&title_color=7C8CFF&icon_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Moabbasi378\&show_icons=true\&hide_border=true\&theme=tokyonight\&title_color=7C8CFF\&icon_color=7C8CFF\&text_color=C9D1D9\&bg_color=0D1117)" alt="GitHub Statistics"/>
+
+\<img width="49%" src="[https://streak-stats.demolab.com/?user=Moabbasi378&hide_border=true&theme=tokyonight&background=0D1117](https://streak-stats.demolab.com/?user=Moabbasi378\&hide_border=true\&theme=tokyonight\&background=0D1117)" alt="GitHub Streak"/>
+
+\<br/>\<br/>
+
+\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378&layout=compact&hide_border=true&theme=tokyonight&title_color=7C8CFF&text_color=C9D1D9&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Moabbasi378\&layout=compact\&hide_border=true\&theme=tokyonight\&title_color=7C8CFF\&text_color=C9D1D9\&bg_color=0D1117)" alt="Most Used Languages"/>
+
+\</div>
+
+---
+
+## 💡 Engineering Philosophy
 
 ```typescript
 const mohammad = {
   role: "Full Stack Developer",
-  stack: ["Next.js", "React", "React Native", "Expo", "TypeScript", "Node.js"],
-  obsessions: ["clean architecture", "performance", "pixel-perfect UI"],
-  ship: () => "fast. clean. scalable.",
+
+  technologies: {
+    frontend: ["Next.js", "React", "TypeScript"],
+    mobile: ["React Native", "Expo"],
+    backend: ["Node.js", "NestJS"],
+    database: ["PostgreSQL", "MongoDB", "Redis"],
+  },
+
+  interests: [
+    "Software Architecture",
+    "Performance Engineering",
+    "Scalable Systems",
+    "AI-Powered Applications",
+  ],
+
+  philosophy: "Simple solutions. Solid foundations.",
 } as const;
 ```
 
-<div align="center">
+---
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
+## 🤝 Let's Connect
 
-</div>
+I'm always interested in meaningful projects, engineering challenges, and opportunities to build something valuable.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer"/>
+\<div align="center">
+
+\<a href="[https://github.com/Moabbasi378](https://github.com/Moabbasi378)">
+\<img src="[https://img.shields.io/badge/Explore_My_Projects-7C8CFF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Projects-7C8CFF?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://www.linkedin.com/in/mohammad-abbasi378](https://www.linkedin.com/in/mohammad-abbasi378)">
+\<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:mohammadabbasi378\@gmail.com">
+\<img src="[https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+*"Build with purpose. Keep it simple. Make it scale."*
+
+\</div>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=140\&section=footer)"/>
