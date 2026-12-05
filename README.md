@@ -30,16 +30,6 @@ I build web and mobile products with **Next.js**, **React Native**, and **NestJS
 
 ---
 
-## GitHub
-
-| Current streak | Repositories | Stars | Commits | Pull requests | Followers |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| **55 days** | 29 | 58 | 75 | 3 | 18 |
-
-<sub>Snapshot of public GitHub data, updated manually.</sub>
-
----
-
 <div align="center">
 
 **Simple solutions. Solid foundations.**
