@@ -30,11 +30,11 @@ I build web and mobile products with **Next.js**, **React Native**, and **NestJS
 
 ---
 
-## GitHub Streak
+## GitHub Stats
 
 <div align="center">
 
-[![GitHub card](https://githubcard.com/Moabbasi378.svg)](https://github.com/Moabbasi378)
+<img src="https://www.gitskins.com/api/card-animated?username=Moabbasi378&theme=github-dark" alt="Moabbasi378's GitHub stats" />
 
 </div>
 
