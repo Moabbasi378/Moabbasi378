@@ -32,9 +32,9 @@ I build web and mobile products with **Next.js**, **React Native**, and **NestJS
 
 ## GitHub
 
-| Repositories | Stars | Commits | Pull requests | Followers |
-|:--:|:--:|:--:|:--:|:--:|
-| 29 | 58 | 75 | 3 | 18 |
+| Current streak | Repositories | Stars | Commits | Pull requests | Followers |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| **55 days** | 29 | 58 | 75 | 3 | 18 |
 
 <sub>Snapshot of public GitHub data, updated manually.</sub>
 
