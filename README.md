@@ -72,7 +72,7 @@ With experience across web, mobile, and backend development, I focus on building
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Moabbasi378/Moabbasi378/main/github-metrics.svg"
+    src="./github-metrics.svg"
     alt="Mohammad's GitHub statistics"
     width="100%"
   />
