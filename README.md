@@ -72,18 +72,14 @@ With experience across web, mobile, and backend development, I focus on building
 
 <p align="center">
   <img
-    src="./github-metrics.svg"
+    src="https://raw.githubusercontent.com/Moabbasi378/Moabbasi378/main/github-metrics.svg"
     alt="Mohammad's GitHub statistics"
     width="100%"
   />
 </p>
 
----
-
-### GitHub Metrics
-
-The statistics above are rendered from [`github-metrics.svg`](./github-metrics.svg), which is generated
-automatically with [lowlighter/metrics](https://github.com/lowlighter/metrics) through GitHub Actions
+The statistics above are rendered from [`github-metrics.svg`](https://raw.githubusercontent.com/Moabbasi378/Moabbasi378/main/github-metrics.svg), generated automatically with
+[lowlighter/metrics](https://github.com/lowlighter/metrics) through GitHub Actions
 (`.github/workflows/metrics.yml`). The workflow runs once every day and can also be triggered manually;
 the generated SVG is committed directly to this repository, so no third-party statistics endpoints are used.
 
