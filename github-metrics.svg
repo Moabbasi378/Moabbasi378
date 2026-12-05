@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="Mohammad Abbasi's GitHub statistics">
+  <defs>
+    <style>
+      .title { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 22; font-weight: 700; fill: #E6EDF3; }
+      .subtitle { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13; fill: #8B949E; }
+      .section { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15; font-weight: 700; fill: #7C8CFF; }
+      .label { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13; fill: #8B949E; }
+      .value { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 20; font-weight: 700; fill: #E6EDF3; }
+      .lang { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13; font-weight: 600; fill: #E6EDF3; }
+      .lang-pct { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 11; fill: #8B949E; }
+    </style>
+  </defs>
+  <rect width="920" height="520" fill="#0D1117"/>
+
+  <!-- Header -->
+  <text x="30" y="40" class="title">Mohammad Abbasi's GitHub Statistics</text>
+  <text x="30" y="60" class="subtitle">Generated from public GitHub data &bull; No external tracking</text>
+
+  <!-- Stat cards -->
+  <g transform="translate(30, 95)">
+    <rect x="0" y="0" width="425" height="120" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="20" y="32" class="label">Stars</text>
+    <text x="20" y="60" class="value">58</text>
+    <text x="405" y="32" text-anchor="end" class="value" fill="#7C8CFF">★</text>
+
+    <text x="20" y="105" class="label">Commits</text>
+    <text x="20" y="133" class="value">75</text>
+    <text x="405" y="105" text-anchor="end" class="value" fill="#7C8CFF">⬬</text>
+  </g>
+
+  <g transform="translate(465, 95)">
+    <rect x="0" y="0" width="425" height="120" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="20" y="32" class="label">Pull Requests</text>
+    <text x="20" y="60" class="value">3</text>
+    <text x="405" y="32" text-anchor="end" class="value" fill="#7C8CFF">⎋</text>
+
+    <text x="20" y="105" class="label">Repositories</text>
+    <text x="20" y="133" class="value">29</text>
+    <text x="405" y="105" text-anchor="end" class="value" fill="#7C8CFF">📦</text>
+  </g>
+
+  <!-- Top Languages -->
+  <text x="30" y="255" class="section">Most Used Languages</text>
+  <g transform="translate(30, 275)">
+    <text x="0" y="22" class="lang">JavaScript</text>
+    <text x="420" y="22" text-anchor="end" class="lang-pct">12 repos</text>
+    <rect x="150" y="10" width="270" height="8" rx="4" fill="#161B22"/>
+    <rect x="150" y="10" width="162" height="8" rx="4" fill="#f1e05a"/>
+
+    <text x="0" y="55" class="lang">TypeScript</text>
+    <text x="420" y="55" text-anchor="end" class="lang-pct">5 repos</text>
+    <rect x="150" y="43" width="270" height="8" rx="4" fill="#161B22"/>
+    <rect x="150" y="43" width="67.5" height="8" rx="4" fill="#3178c6"/>
+
+    <text x="0" y="88" class="lang">HTML</text>
+    <text x="420" y="88" text-anchor="end" class="lang-pct">2 repos</text>
+    <rect x="150" y="76" width="270" height="8" rx="4" fill="#161B22"/>
+    <rect x="150" y="76" width="27" height="8" rx="4" fill="#e34c26"/>
+
+    <text x="0" y="121" class="lang">Python</text>
+    <text x="420" y="121" text-anchor="end" class="lang-pct">2 repos</text>
+    <rect x="150" y="109" width="270" height="8" rx="4" fill="#161B22"/>
+    <rect x="150" y="109" width="27" height="8" rx="4" fill="#3572a5"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="30" y="495" class="subtitle">Mohammad Abbasi &bull; Full Stack Developer &bull; Public GitHub data</text>
+</svg>
